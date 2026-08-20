@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#050814" />
+  <meta name="description" content="قرارات الفريق: الكاشير Desktop، لوحة ويب للمالك، برونز مجاني، فضي 399، جولد 999. طلبات الفرع بدون عمولة." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SpaceMinders | استراتيجية الباقات والتسعير" />
+  <meta property="og:description" content="Desktop للكاشير · ويب للمالك · برونز 0 جنيه · فضي 399 · جولد 999" />
+  <meta property="og:image" content="https://ahmedmansour0012.github.io/spaceminders-team-strategy/spaceminders.png" />
+  <meta property="og:locale" content="ar_EG" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>SpaceMinders | استراتيجية الفريق</title>
+  <link rel="icon" href="spaceminders.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #050814;
+      --card: rgba(16, 24, 40, 0.88);
+      --line: rgba(120, 160, 255, 0.16);
+      --text: #f4f7ff;
+      --muted: #94a3b8;
+      --cyan: #22d3ee;
+      --gold: #f2b705;
+      --ok: #34d399;
+      --bronze: #d4924a;
+      --silver: #c5d0e0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Cairo, Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding-bottom: 48px;
+    }
+    .bg {
+      position: fixed; inset: 0; z-index: -1;
+      background:
+        radial-gradient(ellipse 80% 40% at 50% -8%, rgba(34, 211, 238, 0.12), transparent 55%),
+        radial-gradient(ellipse 50% 30% at 100% 20%, rgba(192, 38, 211, 0.1), transparent 50%),
+        #050814;
+    }
+    .wrap { width: min(100% - 28px, 880px); margin-inline: auto; }
+    header.top {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(5, 8, 20, 0.82);
+      border-bottom: 1px solid var(--line);
+    }
+    .top-inner {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 0;
+    }
+    .top-inner img { width: 42px; height: 42px; object-fit: contain; }
+    .brand strong { display: block; font-size: 14px; letter-spacing: .06em; }
+    .brand span { font-size: 12px; color: var(--muted); }
+    .badge {
+      margin-inline-start: auto;
+      font-size: 11px; font-weight: 700;
+      color: var(--gold);
+      border: 1px solid rgba(242, 183, 5, 0.35);
+      background: rgba(242, 183, 5, 0.1);
+      border-radius: 999px;
+      padding: 6px 10px;
+      white-space: nowrap;
+    }
+    .jump {
+      display: flex; gap: 8px; overflow-x: auto;
+      padding: 0 0 12px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .jump a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--muted);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .hero { padding: 28px 0 8px; }
+    h1 { font-size: clamp(26px, 7vw, 40px); line-height: 1.3; margin: 8px 0 12px; }
+    .lead { color: var(--muted); font-size: 16px; max-width: 42rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .pill {
+      border-radius: 999px; padding: 8px 12px; font-size: 13px; font-weight: 700;
+      background: rgba(34, 211, 238, 0.1); color: var(--cyan); border: 1px solid rgba(34,211,238,.25);
+    }
+    section { padding: 22px 0; }
+    h2 { font-size: 20px; margin-bottom: 12px; }
+    h3 { font-size: 16px; margin-bottom: 6px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 16px 14px;
+      margin-bottom: 12px;
+    }
+    .q { font-weight: 800; font-size: 14px; color: var(--cyan); }
+    .a { color: var(--text); margin-top: 4px; }
+    .grid { display: grid; gap: 12px; }
+    @media (min-width: 720px) {
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+    .tier { border-radius: 18px; padding: 18px; border: 1px solid var(--line); background: var(--card); }
+    .tier.bronze { border-color: rgba(212,146,74,.45); }
+    .tier.silver { border-color: rgba(197,208,224,.4); }
+    .tier.gold { border-color: rgba(242,183,5,.55); }
+    .tier .name { font-size: 13px; font-weight: 800; letter-spacing: .04em; color: var(--muted); }
+    .tier.bronze .name { color: var(--bronze); }
+    .tier.silver .name { color: var(--silver); }
+    .tier.gold .name { color: var(--gold); }
+    .tier .price { font-size: 34px; font-weight: 900; line-height: 1.1; margin: 6px 0 4px; }
+    .tier .price small { font-size: 14px; font-weight: 700; color: var(--muted); }
+    .tier ul { margin: 12px 0 0; padding-right: 18px; color: var(--muted); font-size: 14px; }
+    .tier li { margin: 5px 0; }
+    .tier .fee {
+      margin-top: 12px; font-size: 13px; font-weight: 700;
+      color: var(--ok);
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: right; vertical-align: top; }
+    th { color: var(--muted); font-weight: 700; font-size: 12px; }
+    .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .ok { color: var(--ok); font-weight: 800; }
+    .no { color: var(--muted); }
+    .warn {
+      border: 1px solid rgba(242,183,5,.35);
+      background: rgba(242,183,5,.08);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .warn li { margin: 6px 0; }
+    .msg {
+      background: #0b1220;
+      border: 1px dashed var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      font-size: 14px;
+      color: var(--muted);
+      white-space: pre-wrap;
+    }
+    footer { color: var(--muted); font-size: 12px; padding: 24px 0; }
+    .date { color: var(--muted); font-size: 13px; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="bg"></div>
+  <header class="top">
+    <div class="wrap">
+      <div class="top-inner">
+        <img src="spaceminders.png" alt="SpaceMinders" />
+        <div class="brand">
+          <strong>SPACE MINDERS</strong>
+          <span>موجز الاستراتيجية للفريق</span>
+        </div>
+        <span class="badge">داخلي</span>
+      </div>
+      <nav class="jump">
+        <a href="#decisions">القرارات</a>
+        <a href="#product">Desktop vs Web</a>
+        <a href="#plans">الباقات</a>
+        <a href="#price">الأسعار</a>
+        <a href="#rules">خطوط حمراء</a>
+        <a href="#work">شغل الفريق</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero" id="top">
+      <p class="date">20 أغسطس 2026</p>
+      <h1>الكاشير Desktop. المالك أونلاين من الويب. البرونز ببلاش.</h1>
+      <p class="lead">
+        مبدأ المجانية ثابت: POS + تطبيق + منيو ويب ببلاش.
+        الفضي والجولد باقات نمو فوق المجاني، والعمولة تقل كل ما العميل كبر.
+      </p>
+      <div class="pills">
+        <span class="pill">طلبات الفرع 0% عمولة</span>
+        <span class="pill">عمولة التطبيق/المنيو فقط</span>
+        <span class="pill">Foodics ≈ 2,850–3,730 ج/شهر</span>
+      </div>
+    </div>
+
+    <section id="decisions">
+      <h2>1) القرارات — اقرأوا هذا أولاً</h2>
+      <div class="card">
+        <div class="q">Desktop ولا Web؟</div>
+        <p class="a">متحوّلش الكاشير لويب. Desktop للكاشير (سرعة، طابعات، شغل لو النت وقع، ويندوز 7). ويب للمالك: طلبات لايف ومبيعات اليوم.</p>
+      </div>
+      <div class="card">
+        <div class="q">نكسر مبدأ «كل حاجة ببلاش»؟</div>
+        <p class="a">لا. البرونز = الوعد الحالي كما هو. الفضي والجولد إضافات اختيارية، مش بديل للمجاني.</p>
+      </div>
+      <div class="card">
+        <div class="q">إزاي نكسب؟</div>
+        <p class="a">عمولة على طلبات التطبيق والمنيو فقط + اشتراك للفضي/الجولد. طلبات الكاشير داخل الفرع صفر في كل الباقات.</p>
+      </div>
+      <div class="card">
+        <div class="q">كل نسخة تفيد صاحبها؟</div>
+        <p class="a">نعم. برونز مطعم شغّال حقيقي. فضي للمخزون والسواقين. جولد للفروع والتقارير. مش ديمو مكسور.</p>
+      </div>
+    </section>
+
+    <section id="product">
+      <h2>2) ليه مش Web POS دلوقتي؟</h2>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>المعيار</th>
+              <th>Desktop</th>
+              <th>Web POS كامل</th>
+              <th>هجين (قرارنا)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>سرعة الكاشير / طابعات / انقطاع النت</td>
+              <td class="ok">قوي</td>
+              <td>ضعيف</td>
+              <td class="ok">قوي على الكاشير</td>
+            </tr>
+            <tr>
+              <td>ويندوز 7 في الفروع</td>
+              <td class="ok">يشتغل</td>
+              <td>غالباً لا</td>
+              <td class="ok">يشتغل</td>
+            </tr>
+            <tr>
+              <td>مالك أو هوم شيف من أي جهاز</td>
+              <td>ضعيف</td>
+              <td class="ok">ممتاز</td>
+              <td class="ok">لوحة ويب</td>
+            </tr>
+            <tr>
+              <td>وقت التنفيذ</td>
+              <td class="ok">جاهز</td>
+              <td>8–18 شهر</td>
+              <td class="ok">أسابيع للوحة</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:12px">
+        <p class="a">جمهور الأونلاين مش محتاج كاشير متصفح. محتاج يشوف الطلبات وهو بره الفرع. ده اللي هنبيه: لوحة ويب للمالك. Web Cashier خفيف للمطابخ من غير ويندوز ييجي لاحقاً — مش بديل للكاشير.</p>
+      </div>
+    </section>
+
+    <section id="plans">
+      <h2>3) الباقات</h2>
+      <div class="grid grid-3">
+        <article class="tier bronze">
+          <div class="name">برونز</div>
+          <div class="price">0 <small>جنيه / شهر</small></div>
+          <p class="fee">عمولة 2% · حد 1.5–5 ج للطلب</p>
+          <ul>
+            <li>كاشير كامل + وردية + طباعة</li>
+            <li>كل أنواع الطلب + طلبات الموبايل</li>
+            <li>تطبيق iOS و Android + منيو ويب</li>
+            <li>لوحة ويب: طلبات ومبيعات اليوم</li>
+            <li>فرع واحد · جهاز كاشير واحد</li>
+          </ul>
+        </article>
+        <article class="tier silver">
+          <div class="name">فضي</div>
+          <div class="price">399 <small>جنيه / شهر</small></div>
+          <p class="fee">عمولة 1.5% · حد 1–4 ج · سنوي 3,990</p>
+          <ul>
+            <li>كل البرونز</li>
+            <li>مخزون + وصفات + موردين + مشتريات</li>
+            <li>مصروفات + سواقين + تسوية</li>
+            <li>كوبونات + عروض + مكافآت</li>
+            <li>فرعين · جهازين</li>
+          </ul>
+        </article>
+        <article class="tier gold">
+          <div class="name">جولد</div>
+          <div class="price">999 <small>جنيه / شهر</small></div>
+          <p class="fee">عمولة 1% · حد 1–3 ج · سنوي 9,990</p>
+          <ul>
+            <li>كل الفضي</li>
+            <li>داشبورد تنفيذي وتشغيلي ومالي</li>
+            <li>Insights + CRM ولاء كامل</li>
+            <li>فروع وأجهزة مفتوحة</li>
+            <li>دعم أولوية</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="price">
+      <h2>4) ماذا مفتوح في كل باقة</h2>
+      <div class="scroll">
+        <table>
+          <thead>
+            <tr><th>الموديول</th><th>برونز</th><th>فضي</th><th>جولد</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>كاشير، طلبات، موبايل، تطبيق، منيو، إعدادات، وردية</td>
+              <td class="ok">مفتوح</td>
+              <td class="ok">مفتوح</td>
+              <td class="ok">مفتوح</td>
+            </tr>
+            <tr>
+              <td>مخزون، وصفات، موردين، مشتريات، مصروفات</td>
+              <td class="no">—</td>
+              <td class="ok">مفتوح</td>
+              <td class="ok">مفتوح</td>
+            </tr>
+            <tr>
+              <td>سائقون، تسوية، كوبونات، عروض، مكافآت</td>
+              <td class="no">—</td>
+              <td class="ok">مفتوح</td>
+              <td class="ok">مفتوح</td>
+            </tr>
+            <tr>
+              <td>لوحات الإدارة + CRM</td>
+              <td class="no">—</td>
+              <td class="no">—</td>
+              <td class="ok">مفتوح</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card" style="margin-top:14px">
+        <h3>Add-on لو مش جاهز لباقة كاملة</h3>
+        <div class="scroll">
+          <table>
+            <tbody>
+              <tr><td>مخزون ومشتريات</td><td>199 ج/شهر</td></tr>
+              <tr><td>توصيل وتسوية</td><td>149</td></tr>
+              <tr><td>كوبونات وعروض</td><td>99</td></tr>
+              <tr><td>تقارير متقدمة</td><td>249</td></tr>
+              <tr><td>CRM وولاء</td><td>199</td></tr>
+              <tr><td>فرع إضافي للفضي</td><td>149</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="lead" style="margin-top:8px">ثلاث إضافات أغلى من الفضي → وجّه العميل للفضي.</p>
+      </div>
+
+      <div class="card">
+        <h3>مثال مبيعات احفظوه</h3>
+        <p class="a">سلسلة 8,000 طلب تطبيق/شهر، متوسط 120 جنيه:</p>
+        <p class="a" style="margin-top:8px"><b>برونز ≈ 19,200 ج عمولة</b> · <b>جولد ≈ 10,599 ج</b> شامل الاشتراك. الترقية توفير ≈ 8,600 جنيه/شهر.</p>
+      </div>
+    </section>
+
+    <section id="rules">
+      <h2>5) خطوط حمراء</h2>
+      <div class="warn">
+        <ul>
+          <li>متقفلش الكاشير ولا التطبيق ولا المنيو الويب.</li>
+          <li>مترفعش عمولة البرونز عن 2% بسقف 5 جنيه.</li>
+          <li>متاخدش عمولة على طلبات الكاشير داخل الفرع.</li>
+          <li>العملاء الحاليون: سماح 90 يوم قبل أي قفل شاشات كانوا بيستخدموها.</li>
+          <li>شاشة مقفولة = زر «متاح في الفضي/الجولد» مش رسالة خطأ.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>6) شغل كل فريق — 90 يوم</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>منتج / تطوير</h3>
+          <p class="a">أيام 1–30: الباقة على الحساب + قفل الشاشات حسب الباقة. أيام 31–60: لوحة ويب للمالك + زر ترقية داخل الـ POS. Web POS كامل مش دلوقتي.</p>
+        </div>
+        <div class="card">
+          <h3>مبيعات / دعم</h3>
+          <p class="a">برونز للدخول. فضي لمطعم عنده سواقين أو هدر مخزون. جولد للفروع والتقارير. نفس الأرقام في الجدول — من غير وعود عكس الصفحة.</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:18px">رسائل جاهزة</h3>
+      <div class="card">
+        <p class="a"><b>للجميع:</b> النظام الأساسي ببلاش: كاشير + تطبيق باسمك + منيو ويب. عمولة بسيطة لما الطلب ييجي من تطبيقك. طلبات الفرع صفر.</p>
+      </div>
+      <div class="card">
+        <p class="a"><b>فضي:</b> 399 جنيه — مخزون، سواقين، كوبونات، وعمولة أقل.</p>
+      </div>
+      <div class="card">
+        <p class="a"><b>جولد:</b> 999 جنيه مقابل باقات السوق بآلاف. فروع مفتوحة، تقارير، عمولة 1% بسقف 3 جنيه.</p>
+      </div>
+      <div class="card">
+        <p class="a"><b>أونلاين:</b> مش لازم تقف على كاشير. منيو ويب + تطبيق + لوحة طلبات من أي مكان. لو فتحت فرع، نفس النظام Desktop سريع.</p>
+      </div>
+    </section>
+
+    <footer>
+      SpaceMinders · وثيقة داخلية للفريق · أغسطس 2026 · غير للنشر خارج الفريق قبل اعتماد الأسعار.
+    </footer>
+  </main>
+</body>
+</html>
